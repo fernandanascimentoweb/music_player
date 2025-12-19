@@ -1,0 +1,11 @@
+.player {
+  width: 320px;
+  height: 600px;
+  background: linear-gradient(180deg, #1e1b36, #3a2a5e);
+  border-radius: 24px;
+  padding: 20px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}

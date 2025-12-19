@@ -1,0 +1,16 @@
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.controls button {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  background: #ff4d6d;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+}

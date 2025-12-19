@@ -1,0 +1,56 @@
+.song {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: #2c234a;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+/* barra de rolagem */
+
+.songs {
+    max-height: 260px;       /* controla o tamanho da lista */
+    overflow-y: auto;        /* ativa rolagem vertical */
+    padding-right: 5px;      /* evita cortar a scrollbar */
+
+}
+
+.songs::-webkit-scrollbar {
+  width: 6px;
+}
+
+.songs::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.songs::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+}
+
+.songs::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* fim barra rolagem */
+
+.song.active {
+  background: #ff4d6d;
+}
+
+.song img {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+}
+
+.song h4 {
+  font-size: 14px;
+}
+
+.song span {
+  font-size: 12px;
+}

@@ -1,0 +1,15 @@
+.now-playing {
+  text-align: center;
+}
+
+.now-playing img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin: 10px 0;
+}
+
+.label {
+  font-size: 12px;
+  opacity: 0.8;
+}
